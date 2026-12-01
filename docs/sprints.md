@@ -69,5 +69,7 @@ Esta planificación distribuye las tareas de seguimiento y cierre entre las dos 
 ## Issues de seguimiento en GitHub
 
 - [Sprint 1 — Modelado formal y validación](https://github.com/asmunozv/TC_Deber2/issues/2) — asignado a Ariana; Jeanneth figura como responsable de revisión.
-- [Sprint 2 — Algoritmos logísticos y pruebas](https://github.com/asmunozv/TC_Deber2/issues/3) — Jeanneth es la responsable de revisión indicada en el issue; quedó sin asignación técnica de GitHub porque el repositorio no permite asignar actualmente a `@jann1111`.
+- [Sprint 2 — Algoritmos logísticos y pruebas](https://github.com/asmunozv/TC_Deber2/issues/3) — Jeanneth es la responsable de revisión indicada en el issue.
 - [Sprint 3 — Complejidad, integración y release final](https://github.com/asmunozv/TC_Deber2/issues/1) — asignado a Ariana; Jeanneth figura como revisora.
+
+**Asignación del Sprint 2:** GitHub registra a Jeanneth (`@jann1111`) como responsable del issue #3.
